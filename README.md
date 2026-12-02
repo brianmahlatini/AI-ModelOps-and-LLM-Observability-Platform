@@ -1,5 +1,7 @@
 # AI ModelOps & LLM Observability Platform
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 An end-to-end observability starter for AI applications. Sentinel brings LLM request telemetry, token and cost accounting, latency and reliability signals, prompt version comparisons, and evaluation-risk indicators into one operator dashboard.
 
 > **Demo data:** The dashboard seeds deterministic synthetic traces over 28 days on first startup. Evaluation and hallucination scores are illustrative signals, not factuality guarantees. Do not use the included heuristic evaluator or demo thresholds as a production safety control.
